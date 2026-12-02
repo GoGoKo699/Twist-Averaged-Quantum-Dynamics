@@ -1,6 +1,6 @@
 # Minimum settings for three-round odd-ring dynamics
 
-Take an odd ring of length $L$ with unit nearest-neighbor hopping and no onsite terms. Each shot draws one seam factor $z=e^{i\phi}$ and one native pulse order, repeats the order $r$ times with $h=T/r$, and measures one site occupation. A setting is a distinct pair of seam and order. The ensemble weights and pulse fractions are fixed in advance and independent of $T,h$, the input, and the readout. Each bond's real pulse fractions sum to one per period. Bonds in a parallel round are pairwise disjoint.
+Take an odd ring of length $L$ with unit nearest-neighbor hopping and no onsite terms. Each shot draws one seam factor $z=e^{i\phi}$ and one native pulse order, repeats the order $r$ times with $h=T/r$, and measures one site occupation. The repeated word is the entire circuit between preparation and readout. A setting is a distinct pair of seam and order. The ensemble weights and pulse fractions are fixed in advance and independent of $T,h$, the input, and the readout. Each bond's real pulse fractions sum to one per period. Bonds in a parallel round are pairwise disjoint.
 
 A localized input on the ring corresponds to occupying its residue class modulo $L$ on the line. A general diagonal filling profile repeats with period $L$. The digital comparison lifts every scheduled layer with that same period. Define weak step bias against exact ring dynamics averaged over the same phase marginal. Adding the exact ring-to-line bias gives the total error against the exact line.
 
@@ -62,7 +62,7 @@ At a real seam the winding block vanishes. The two real phases give the same neu
 
 ### One fixed readout
 
-Write $L=2m+1$ and fix readout 0. The neutral rows at shortest distances $d=2,\ldots,m$ in either direction give the sums of the commutator coefficients on those shortest arcs at degree $2d-1$. Taking differences kills $s_0,\ldots,s_{m-2}$ and $s_{m+1},\ldots,s_{L-2}$ in every null vector. The degree-three nearest-site row then kills $s_{L-1}$. The degree-$L$ row for source $m$ detects $s_{m-1}+s_m$. The short image contributes a single extra backtrack with the leap through the opposite bond. The complementary long image contributes its shortest path with one commutator contraction. These terms have the same coefficient.
+Write $L=2m+1$ and fix readout 0. The neutral rows at shortest distances $d=2,\ldots,m$ in either direction give the sums of the commutator coefficients on those shortest arcs at degree $2d-1$. Taking differences kills $s_0,\ldots,s_{m-2}$ and $s_{m+1},\ldots,s_{L-2}$ in every null vector. The degree-three nearest-site row then kills $s_{L-1}$. The row of degree $L$ for source $m$ detects $s_{m-1}+s_m$. The short image contributes a single extra backtrack with the leap through the opposite bond. The complementary long image contributes its shortest path with one commutator contraction. These terms have the same coefficient.
 
 The unresolved difference of the last two entries is an infinitesimal conjugation by the opposite-bond generator. It mixes only the two opposite input columns in row 0. In the real skew gauge the response there is proportional to the product of the propagator entries from those two columns. Reflection interchanges the entries under $T\mapsto -T$, so the product has zero odd-time part. The neutral rank is exactly $L-1$ and every neutral null vector has zero circulation.
 
@@ -72,7 +72,7 @@ For the fixed-root winding block, at degree $L-1$ the return detects $\sum_{j=0}
 -b\sum_{j=0}^{b-2}s_j+(L-b)\sum_{j=b}^{L-2}s_j.
 ```
 
-They come from contracting a consecutive bond pair in either of the two shortest interfering arcs. Once the sum vanishes, the source rows successively force $s_0,\ldots,s_{L-2}$ to vanish. The degree-$L+1$ return detects $s_{L-1}$. A once-winding path can use the root-straddling leap only with an extra backtrack. It places the opposite hop before the leap at the start or after it at the end. The reversed winding gives the same coefficient. This uses only $L+2<2L$ insertions.
+They come from contracting a consecutive bond pair in either of the two shortest interfering arcs. Once the sum vanishes, the source rows successively force $s_0,\ldots,s_{L-2}$ to vanish. The return at degree $L+1$ detects $s_{L-1}$. A once-winding path can use the root-straddling leap only with an extra backtrack. It places the opposite hop before the leap at the start or after it at the end. The reversed winding gives the same coefficient. This uses only $L+2$ insertions, fewer than $2L$.
 
 For the unit triangle the distance-two neutral witness overlaps the nearest-site transition. The degree-three neutral off-diagonal row instead detects $S$. The neutral response is skew with zero row sums. Such a three-site matrix is cyclically invariant, so equivariance under cyclic shifts makes its only linear coefficient proportional to the circulation. The all-readout winding returns still have rank three. At a fixed root the winding rank is three using degrees two and four. These ranks yield the same setting minima for the triangle.
 
@@ -95,7 +95,7 @@ Satisfying only the weak rows below $2L$ does not guarantee fixed-time weak seco
 
 ## Resource comparison
 
-A three-coloring partitions bonds into disjoint matchings. Use one full pulse per bond in the forward or reverse color order. For the four-round construction, single out a bond $Q$ and partition the remaining path into matchings $A,B$. Repeat the symmetric word $A/2,Q/2,B,Q/2,A/2$ and merge consecutive half-$A$ layers. Each component denotes a matching pulse with the indicated time fraction.
+A three-coloring partitions bonds into disjoint matchings. Use one full pulse per bond in the forward or reverse color order. For the four-round construction, single out a bond $Q$ and partition the remaining path into matchings $A,B$. Repeat the symmetric word $A/2,Q/2,B,Q/2,A/2$ and merge consecutive $A/2$ layers. Each component denotes a matching pulse with the indicated time fraction.
 
 | Frozen protocol | Settings | Rounds per shot | Native calls per shot | First possible winding bias |
 | --- | ---: | ---: | ---: | ---: |
