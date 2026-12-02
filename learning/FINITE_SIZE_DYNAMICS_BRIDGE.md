@@ -37,6 +37,16 @@ On the ring there are also clockwise and counterclockwise four-hop return amplit
 
 The phases $0$ and $\pi$ reverse this contribution. At order eight, the two-setting average can retain a winding-two contribution. The [sharpness proof](../science/optimality.md) uses two species and an independently prepared onsite pair in each cell to expose a stronger obstruction. Even after every nonzero winding is averaged away, the estimated double occupancy can retain finite-size bias from the zero harmonic.
 
+## From a Hamiltonian to a three-round circuit
+
+For the [digital odd-ring problem](../science/odd-ring-settings.md), read Sergio Blanes, Fernando Casas and Ander Murua, *Splitting methods for differential equations*, **Acta Numerica 33**, 1–161 (2024). Section 1.1 introduces Lie–Trotter and Strang formulas. Section 1.3 defines the adjoint method and uses it to construct symmetric compositions. Section 2.2 derives order conditions from the Baker–Campbell–Hausdorff (BCH) expansion. [Open preprint](https://arxiv.org/abs/2401.01722) · [Published article](https://doi.org/10.1017/S0962492923000077)
+
+Write the logarithm of a consistent period as $hA+h^2B+O(h^3)$, where $A$ is the target hopping generator and $B$ is the adjacent-bond commutator sum. Reverse the pulse order while preserving the pulse fractions. The new period is the adjoint method $W(-h)^{-1}$, and its quadratic coefficient is $-B$. After $r=T/h$ periods, the occupation is sensitive to a perturbation of size $hB$ in the effective generator. The two orders give opposite first-order responses, so averaging their occupations at a fixed seam leaves $O(h^2)$ weak step bias. A symmetric composition instead cancels the quadratic coefficient inside each shot.
+
+To compare the ring with the line, apply the same ordered pulses to each period of the line. The neutral terms lift as in the continuous problem. In pure hopping, a transition probability pairs two path amplitudes. An odd winding on an odd ring uses an odd total number of hopping insertions, which makes the cross coefficient imaginary when the seam is real. Its contribution to the probability vanishes for either schedule. At $+i$ and $-i$ the same winding contribution is real and reverses sign. The exact response rank tests track how that contribution also depends on the ordered pulses.
+
+Compare [the deterministic pulse construction](https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/blob/main/science/phased_rings.md) with [the fixed-output rank test](../verification/README.md). Count the commutator as two original hopping insertions when matching each weak-response coefficient to the winding expansion.
+
 ## Check your understanding
 
 **Exercise 1.** A six-site ring contribution has current $q=1$. What is the minimum number of hops that could produce it, and what does the sign average do to it?

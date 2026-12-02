@@ -2,7 +2,7 @@
 
 The 30 milestones follow two phases. The **12 background milestones** develop the local model, periodic embeddings and current selection rules. The **18 research milestones** combine these ingredients into the two-setting estimator, its sharp common-flux obstruction and its error and scope conditions.
 
-Use the [linked-cluster bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md) alongside this map. It identifies the sections of Tang, Khatami and Rigol that teach connected embeddings and supplies the real-time and charge-symmetry steps that the proof needs.
+Use the [learning bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md) alongside this map. It connects Tang, Khatami and Rigol's linked-cluster guide to the real-time proof. Its digital section uses Blanes, Casas and Murua to connect pulse order and weak bias to the same winding test.
 
 ## Background
 
@@ -75,6 +75,8 @@ Use the [linked-cluster bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md) alongside this m
 **Earlier milestones.** [M01](#m01-local-lattice-sites), [M05](#m05-local-readout).
 
 **Connection.** Time order counts repeated uses of an edge as separate insertions. [Two-flux proof](../science/two-flux.md)
+
+For a pulse circuit, expand the ordered product and track the original hops inside a commutator. One adjacent-bond commutator contributes two hopping insertions. [Splitting bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md#from-a-hamiltonian-to-a-three-round-circuit)
 
 ### M08 Connected support
 
@@ -208,6 +210,8 @@ Use the [linked-cluster bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md) alongside this m
 
 **Connection.** Increasing the shot count tightens sampling error. Changing the two-flux model or time window controls the finite-size bias. [Model and results](../science/README.md)
 
+For the digital protocol, also compare $O(h^2)$ weak step bias, the number $T/h$ of periods in each shot, and the number of calibrated phase/order settings. [Digital odd-ring result](../science/odd-ring-settings.md)
+
 ### M21 Why one setting can fail
 
 **Question.** Can tuning a single static angle cancel every leading term?
@@ -298,6 +302,8 @@ Use the [linked-cluster bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md) alongside this m
 
 **Connection.** Finite examples test the predictions and model boundaries. The lifting argument supplies the general statement. [Exact verification](../verification/README.md)
 
+Reproduce the fixed-output neutral and winding ranks for five, seven and nine sites. Compare the two imaginary seams with the real-seam calculation, where the winding rows vanish. [Exact rank check](../verification/check_odd_ring_settings.py)
+
 ### M30 Assess the finite-ring estimate
 
 **Question.** When is the two-setting method scientifically useful?
@@ -307,3 +313,5 @@ Use the [linked-cluster bridge](FINITE_SIZE_DYNAMICS_BRIDGE.md) alongside this m
 **Earlier milestones.** [M19](#m19-one-shot-protocol), [M20](#m20-sampling-and-bias), [M25](#m25-sharp-common-flux-limit), [M26](#m26-bounds-away-from-zero), [M27](#m27-phase-setting-accuracy), [M28](#m28-neutral-intersite-interaction), [M29](#m29-reproduce-and-challenge).
 
 **Connection.** The estimate combines resource and error claims only within the measured model and the proved time range. [Model and results](../science/README.md)
+
+For pure odd-ring hopping, explain how winding parity allows a single real seam with two pulse orders. Compare its three recurring rounds with the deterministic four-round formula and identify when the step bias and the ring-to-line bias enter. [Digital odd-ring result](../science/odd-ring-settings.md) · [Odd-Cycle-Trotter-Processing](https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing)

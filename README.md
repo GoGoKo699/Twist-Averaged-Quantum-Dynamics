@@ -10,12 +10,15 @@ The protocol uses a product preparation of period $L$, locally charge-invariant 
 | [Optimality](science/optimality.md) | One static setting can fail, and even an arbitrary static common-flux average can retain a bias at order $2L$. |
 | [Time and calibration](science/bounds.md) | Interacting-chain and seam-error bounds, a factorial tail for quadratic fermions, and a sharp doubling of the exponential-bias time threshold for uniform free-chain density. |
 | [Scope of the mechanism](science/scope.md) | Charge-neutral terms on bonds can reduce the protected order. |
+| [Digital odd-ring occupation](science/odd-ring-settings.md) | Three-round circuits need two orders at one real seam, or four phase/order settings when the seam phases are fixed to $+i$ and $-i$. Both choices give second-order weak step bias and cancel through $2L-1$ hopping insertions in the homogeneous hopping model. |
 
 Start with the [model and scientific account](science/README.md). The [related-work comparison](references/RELATED_WORK.md) explains how the result builds on finite-size bounds and earlier use of twist averaging in real-time Hubbard simulations.
 
+[Odd-Cycle-Trotter-Processing](https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing) supplies the native round model, the deterministic four-round formula, and the comparison with held forward/reverse schedules.
+
 ## Learn and verify
 
-The [linked-cluster bridge](learning/FINITE_SIZE_DYNAMICS_BRIDGE.md) uses Tang, Khatami and Rigol's *A Short Introduction to Numerical Linked-Cluster Expansions* to connect cluster embeddings to the real-time proof. The [30-milestone map](learning/MILESTONES.md) gives a route through the prerequisites, theorem and limitations. The [reading guide](llms.txt) locates the authoritative statements and proofs.
+The [learning bridge](learning/FINITE_SIZE_DYNAMICS_BRIDGE.md) connects Tang, Khatami and Rigol's linked-cluster guide to the real-time lifting proof and uses Blanes, Casas and Murua's splitting survey to explain the digital schedules. The [30-milestone map](learning/MILESTONES.md) gives a route through the prerequisites, proofs and checks. The [reading guide](llms.txt) locates the results.
 
 Run the [exact checks](verification/README.md) from the repository root with Python 3.
 
@@ -23,7 +26,7 @@ Run the [exact checks](verification/README.md) from the repository root with Pyt
 python3 verification/run_all.py
 ~~~
 
-The checks cover interacting Hubbard rings, a bond-interaction counterexample, and the density and doublon coefficients in the free obstruction. The analytic proofs establish the general results.
+The checks cover interacting Hubbard rings, a bond-interaction counterexample, the density and doublon coefficients in the free obstruction, and exact occupation-response ranks for three-round odd-ring circuits. The analytic proofs establish the general results.
 
 ## Purpose and contact
 

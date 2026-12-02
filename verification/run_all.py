@@ -187,6 +187,11 @@ def check_free_obstruction(length, p):
 
 
 if __name__ == "__main__":
+    if __package__:
+        from .check_odd_ring_settings import check_odd_ring_settings
+    else:
+        from check_odd_ring_settings import check_odd_ring_settings
+
     for size in (4, 5, 6):
         check_hubbard(size)
     check_bond_density()
@@ -195,3 +200,4 @@ if __name__ == "__main__":
         for probability in (Fraction(1, 3), Fraction(3, 5)):
             check_free_obstruction(size, probability)
         print(f"Free ring L={size}: density harmonics and constant doublon obstruction verified")
+    check_odd_ring_settings()
