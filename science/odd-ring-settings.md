@@ -74,7 +74,7 @@ For the fixed-root winding block, at degree $L-1$ the return detects $\sum_{j=0}
 
 They come from contracting a consecutive bond pair in either of the two shortest interfering arcs. Once the sum vanishes, the source rows successively force $s_0,\ldots,s_{L-2}$ to vanish. The degree-$L+1$ return detects $s_{L-1}$. A once-winding path can use the root-straddling leap only with an extra backtrack. It places the opposite hop before the leap at the start or after it at the end. The reversed winding gives the same coefficient. This uses only $L+2<2L$ insertions.
 
-For the unit triangle the distance-two neutral witness overlaps the nearest-site transition. The degree-three neutral off-diagonal row instead detects $S$. All neutral rows are proportional to that circulation since the neutral response is skew and has zero row sums on three sites. The all-readout winding returns still have rank three. At a fixed root the winding rank is three using degrees two and four. These ranks yield the same setting minima for the triangle.
+For the unit triangle the distance-two neutral witness overlaps the nearest-site transition. The degree-three neutral off-diagonal row instead detects $S$. The neutral response is skew with zero row sums. Such a three-site matrix is cyclically invariant, so equivariance under cyclic shifts makes its only linear coefficient proportional to the circulation. The all-readout winding returns still have rank three. At a fixed root the winding rank is three using degrees two and four. These ranks yield the same setting minima for the triangle.
 
 ## Why the minima are sharp
 
@@ -109,17 +109,7 @@ Fresh forward/reverse choices each period also give weak second order. The one-s
 
 All the second-order methods have sufficient repetitions $r=O(\epsilon_{\rm step}^{-1/2})$ for a separate fixed-time step tolerance. Constants depend on the method and $T$. The winding bias needs its own budget. For statistical tolerance $\eta$ and failure probability $\delta$, a sufficient **total** count is $\lceil\log(2/\delta)/(2\eta^2)\rceil$ shots. Each result is Bernoulli with the ensemble mean, even under setting randomization. Multiply the per-shot rounds and calls by this total count.
 
-Here is a uniform-ring example at $T=1,r=32$, maximizing the absolute occupation error over all periodic diagonal preparations and all readouts. The exact line occupation uses the sum of squared Bessel amplitudes over all images of each residue.
-
-| Protocol | 5 sites | 7 sites | 9 sites |
-| --- | ---: | ---: | ---: |
-| Frozen forward/reverse, real seam | $4.4232\times10^{-4}$ | $3.1742\times10^{-4}$ | $3.1743\times10^{-4}$ |
-| Frozen forward/reverse, fixed $+i$ | $1.3151\times10^{-1}$ | $1.5301\times10^{-2}$ | $1.2230\times10^{-3}$ |
-| Frozen forward/reverse, $+i,-i$ | $2.5894\times10^{-4}$ | $3.1726\times10^{-4}$ | $3.1743\times10^{-4}$ |
-| Fresh forward/reverse, real seam | $2.7154\times10^{-4}$ | $1.7077\times10^{-4}$ | $1.7232\times10^{-4}$ |
-| Symmetric, real seam | $2.2824\times10^{-4}$ | $1.3793\times10^{-4}$ | $1.4007\times10^{-4}$ |
-
-The frozen three-round protocols use 96 rounds per shot. The symmetric circuit uses 129 but has a smaller step-bias constant in this example. At matched tolerances the required repetitions therefore matter.
+The [accuracy and cost comparison in Odd-Cycle-Trotter-Processing](https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing/blob/main/science/occupation_settings.md) evaluates the fixed-order, frozen and fresh randomized, and symmetric schedules against the same exact period-matched line. It also compares their round counts at a matched step-bias tolerance.
 
 ## Provenance and learning
 
