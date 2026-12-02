@@ -1,0 +1,14 @@
+# Twist-Averaged Quantum Dynamics
+
+> Two antipodal boundary fluxes cancel the leading finite-size terms in a period-matched product quench with local number-invariant readout.
+
+- Scientific model and access: [science/README.md](science/README.md)
+- Charge-selection and rooted lifting proof: [science/two-flux.md](science/two-flux.md)
+- One-setting and static common-flux obstructions: [science/optimality.md](science/optimality.md)
+- Quantitative error and calibration bounds: [science/bounds.md](science/bounds.md)
+- Extension to charge-neutral bond terms and examples: [science/scope.md](science/scope.md)
+- Context and bibliographic references: [references/RELATED_WORK.md](references/RELATED_WORK.md)
+- Learn the project: [learning/FINITE_SIZE_DYNAMICS_BRIDGE.md](learning/FINITE_SIZE_DYNAMICS_BRIDGE.md), then [learning/MILESTONES.md](learning/MILESTONES.md)
+- Reproduce exact arithmetic: [verification/README.md](verification/README.md)
+
+The order-$2L$ claim is a bias guarantee for a finite ring versus the infinite line. The interacting theorem uses a local product preparation and onsite charge-conserving terms plus nearest-neighbor unit-charge transfers. The stronger factorial tail uses quadratic fermion dynamics. The optimality statement uses one normalized time-independent common-flux measure for both density and double occupancy. Statistical error is ordinary bounded-sample error in addition to finite-size bias.
