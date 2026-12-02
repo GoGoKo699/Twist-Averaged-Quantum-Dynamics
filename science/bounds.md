@@ -10,12 +10,13 @@ Let $F_\infty(t)$ be the expectation of a one-site observable $O$ in the infinit
 
 Let $J$ bound the sum of the norms of the two directed transfers on each bond, and set $x=J|t|$. Move the onsite terms into a unitary interaction picture. The dressed transfers retain their support and charge weight, and the dressed observable retains its norm and one-site support. The cancellation proof gives the absolutely convergent bound
 
+**(1)**
+
 ```math
 \left|\overline F_L(t;\phi)-F_\infty(t)\right|
 \le 2\|O\|\sum_{p\ge L}
  \frac{(4x)^p}{p!}
  \frac{(2px)^p}{p!}e^{2px}.
-\tag{1}
 ```
 
 Take a term of order $n$ in the ordered expansion in hopping insertions and let $p$ be its number of distinct edges. The union of supports is an interval until it spans the ring, so each first-introduction slot has at most two choices of boundary edge. On each edge, sum the two directions by their commutator norm bound $2J$. The $p$ first introductions occupy at most $\binom{n}{p}$ sets of slots. Every other slot has at most $p$ existing edges. The ordered integral has volume $|t|^n/n!$. The resulting bound in units of $\lVert O\rVert$ is
@@ -30,10 +31,11 @@ All word contributions with $p\lt L$ match under the rooted lift. A remaining no
 
 For fixed $t$, put $C(x)=8e^2 x^2e^{2x}$. The elementary bound $p!\ge(p/e)^p$ yields, for $L\gt 0$ and $L\ge 2C(x)$,
 
+**(2)**
+
 ```math
 \left|\overline F_L(t;\phi)-F_\infty(t)\right|
 \le 4\|O\| \left(\frac{C(x)}{L}\right)^L.
-\tag{2}
 ```
 
 Equation (1) also gives the $|t|^{2L}$ order at every fixed ring size. Its constants are independent of the onsite strength. An interacting bound of order $(cJ|t|/L)^{2L}$ throughout a time window proportional to $L$ remains open here.
@@ -42,17 +44,19 @@ Equation (1) also gives the $|t|^{2L}$ order at every fixed ring size. Its const
 
 For a number-conserving quadratic chain with a finite number of fermion modes per site, let $J_{\rm sp}$ bound the operator norm of each forward one-particle hopping block. Arbitrary Hermitian one-particle onsite blocks are allowed. The site-product preparation may have non-Gaussian correlations among the modes within a site, provided that it commutes with local number. Write a local number-preserving operator as a linear combination of normal-ordered monomials. For a monomial $M$ with $m\ge 1$ creation and $m$ annihilation operators built from unit-norm one-particle vectors at the readout site, the sign pair gives
 
+**(3)**
+
 ```math
 \left|\overline F_L(t;\phi;M)-F_\infty(t;M)\right|
    \le 2 \sum_{n\ge 2L} \frac{(4mJ_{\rm sp}|t|)^n}{n!}.
-\tag{3}
 ```
 
 For an arbitrary such observable, sum (3) with the absolute coefficients of its monomials. The coefficient sum depends only on the local operator and the onsite dimension. The identity term has zero bias. In particular, with $\xi=4mJ_{\rm sp}|t|\lt 2L+1$, (3) is at most
 
+**(4)**
+
 ```math
 \frac{2}{1-\xi/(2L+1)}\left(\frac{e\xi}{2L}\right)^{2L}.
-\tag{4}
 ```
 
 Each evolved field remains linear. Its one-particle propagator on the twisted ring is the sum of its infinite-chain lifts, weighted by the phase of each seam traversal. This follows directly by lifting each term in the one-particle path expansion to the unique walk starting at the selected readout-site lift. A sitewise unitary interaction picture absorbs the onsite blocks. Each hopping path of length $n$ then has norm at most $(J_{\rm sp}|t|)^n/n!$, and there are at most $2^n$ choices of hops for a field. The same estimates apply to a creation field, with the complex-conjugate phase relative to an annihilation field. Conjugating all the phases merely changes the convention for the direction of a winding.
@@ -67,6 +71,8 @@ Take a uniform spinless chain with hopping $J\gt 0$, $L$ divisible by four, and 
 
 The image distances are all congruent modulo four. For $0\lt s\le L/4$, the Bessel functions at all these distances are positive, as shown below. The sign pair leaves the cross products whose lifts differ by an even multiple of $L$; their phases agree, so all these cross products are nonnegative. The two ordered terms from the lifts $L/2$ and $-3L/2$ alone give
 
+**(5)**
+
 ```math
 \begin{split}
 \overline F_L(t;0)-F_\infty(t)
@@ -74,7 +80,6 @@ The image distances are all congruent modulo four. For $0\lt s\le L/4$, the Bess
 &\ge \frac{2s^{2L}}{(L/2)!(3L/2)!}
  \exp\!\left[-2s^2\left(\frac1{L/2+1}+\frac1{3L/2+1}\right)\right].
 \end{split}
-\tag{5}
 ```
 
 For example, the last line is at least $2((2/3)e^{-1/6}s/L)^{2L}$ on this time window. Thus the $2L$ scale in (4) is attained up to constants inside the power for this family.
@@ -111,18 +116,20 @@ An unknown common offset preserves the cancellation since any antipodal pair wor
 
 Its magnitude is at most one in the even sector and at most $|w|\eta$ in the odd sector. The even-sector estimate (1) still holds. The new odd contribution is bounded by
 
+**(6)**
+
 ```math
 \|O\|\eta\frac{(4x)^L}{L!}e^{2Lx}(1+2x).
-\tag{6}
 ```
 
 Indeed, any odd-winding word must use all $L$ edges, and a word of degree $n$ has $|w|\le n/L$. In the word count of (1), set $p=L$ and sum over all $n\ge L$, with the extra factor $n/L$. Up to degree $2L-1$ only windings $\pm1$ can leak. A differential phase error can therefore restore a bias of order $\eta |t|^L$. Couplings with nonzero unpaired flux contrast at order $L$ can realize this behavior for a suitable common offset.
 
 A hopping error that changes the strength of the seam term is also a Hamiltonian perturbation. If it adds operators $E_0,E_1$ in the two respective settings, their mean contribution to the bias relative to the specified Hamiltonian is bounded by
 
+**(7)**
+
 ```math
  |t|\|O\|\big(\|E_0\|+\|E_1\|\big).
-\tag{7}
 ```
 
 This follows by applying the unitary Duhamel estimate $\lVert U_{H+E}(t)-U_H(t)\rVert\le |t|\lVert E\rVert$ to each setting. A strength error on an edge incident to the readout site can change the occupation at order $t^2$, since the return probability at short times depends on the squared outgoing hopping amplitudes. Exact antipodal phases protect the winding projection when the two runs realize the specified hopping strengths.
