@@ -18,7 +18,7 @@ Let $J$ bound the sum of the norms of the two directed transfers on each bond, a
 \tag{1}
 ```
 
-Take a term of order $n$ in the ordered expansion in hopping insertions and let $p$ be its number of distinct edges. The union of supports is an interval until it spans the ring, so each first-introduction slot has at most two choices of boundary edge. On each edge, sum the two directions by their commutator norm bound $2J$. The $p$ first introductions occupy at most $\binom{n}{p}$ sets of slots. Every other slot has at most $p$ existing edges. The ordered integral has volume $|t|^n/n!$. The resulting bound in units of $\|O\|$ is
+Take a term of order $n$ in the ordered expansion in hopping insertions and let $p$ be its number of distinct edges. The union of supports is an interval until it spans the ring, so each first-introduction slot has at most two choices of boundary edge. On each edge, sum the two directions by their commutator norm bound $2J$. The $p$ first introductions occupy at most $\binom{n}{p}$ sets of slots. Every other slot has at most $p$ existing edges. The ordered integral has volume $|t|^n/n!$. The resulting bound in units of $\lVert O\rVert$ is
 
 ```math
  \frac{(4x)^p}{p!}\frac{(2px)^{n-p}}{(n-p)!}.
@@ -91,7 +91,7 @@ Let $D$ be half the respective minimum separation, $L/2$ or $L$. At least one di
 2\left(\sum_{|n|\ge D}|B_n|\right)\left(\sum_{n\in\mathbb Z}|B_n|\right).
 ```
 
-If $u\le\theta D$ for fixed $0\lt\theta\lt1$, set $a=\operatorname{arcosh}(1/\theta)$. Shifting the coefficient contour of $\exp[(u/2)(z-z^{-1})]$ to radius $e^a$ gives $|B_n|\le\exp[-|n|a+u\sinh a]$. The tail is exponentially small in $D$ since $a-\theta\sinh a\gt0$. The rest of the second sum is $O(\sqrt D)$ by $\sum_n|B_n|^2=1$. The bias is thus exponentially small uniformly over periodic filling probabilities up to any fixed fraction of $L/(4J)$ for ordinary periodic boundaries, or $L/(2J)$ for the two-flux rule.
+If $u\le\theta D$ for fixed $0\lt\theta\lt1$, set $a=\mathrm{arcosh}(1/\theta)$. Shifting the coefficient contour of $\exp[(u/2)(z-z^{-1})]$ to radius $e^a$ gives $|B_n|\le\exp[-|n|a+u\sinh a]$. The tail is exponentially small in $D$ since $a-\theta\sinh a\gt0$. The rest of the second sum is $O(\sqrt D)$ by $\sum_n|B_n|^2=1$. The bias is thus exponentially small uniformly over periodic filling probabilities up to any fixed fraction of $L/(4J)$ for ordinary periodic boundaries, or $L/(2J)$ for the two-flux rule.
 
 These time coefficients are sharp for uniform exponential suppression along even ring sizes. For the ordinary ring, fill only residue $L/2$ and evaluate at $u=L/2$. The two nearest lifts give $2\mathrm J_{L/2}(L/2)^2$, while all other cross terms are exponentially small. For the two-flux rule, fill only residue $0$ and evaluate at $u=L$. The pair of lifts at $-L$ and $L$ gives $2\mathrm J_L(L)^2$. All other surviving cross terms use a lift with magnitude at least $2L$ and are exponentially small. Both leading biases are $\Theta(L^{-2/3})$ by the Bessel turning-point asymptotic. [NIST DLMF, Eq. 10.19.8](https://dlmf.nist.gov/10.19.E8)
 
@@ -125,4 +125,4 @@ A hopping error that changes the strength of the seam term is also a Hamiltonian
 \tag{7}
 ```
 
-This follows by applying the unitary Duhamel estimate $\|U_{H+E}(t)-U_H(t)\|\le |t|\|E\|$ to each setting. A strength error on an edge incident to the readout site can change the occupation at order $t^2$, since the return probability at short times depends on the squared outgoing hopping amplitudes. Exact antipodal phases protect the winding projection when the two runs realize the specified hopping strengths.
+This follows by applying the unitary Duhamel estimate $\lVert U_{H+E}(t)-U_H(t)\rVert\le |t|\lVert E\rVert$ to each setting. A strength error on an edge incident to the readout site can change the occupation at order $t^2$, since the return probability at short times depends on the squared outgoing hopping amplitudes. Exact antipodal phases protect the winding projection when the two runs realize the specified hopping strengths.

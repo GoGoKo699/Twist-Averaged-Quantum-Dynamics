@@ -23,7 +23,7 @@ p\sum_q |a_q|^2,\qquad
 
 The distinction is that one ring pair supplies every image path, while distinct occupied sites of the line supply independent pair bits.
 
-For a normalized measure $\mu$ over fluxes, let $m_k=\int\cos(k\phi)\,d\mu(\phi)$. Through degree $2L$ the return amplitude is $a_0+2a_1\cos\phi+2a_2\cos(2\phi)$. At degree $L$ the averaged density bias in $z$ has coefficient $4p(-1)^{L/2}m_1/L!$. In particular, the untwisted ring can attain this bias order. To eliminate that coefficient the measure must have $m_1=0$.
+For a normalized measure $\mu$ over fluxes, let $m_k=\int\cos(k\phi) d\mu(\phi)$. Through degree $2L$ the return amplitude is $a_0+2a_1\cos\phi+2a_2\cos(2\phi)$. At degree $L$ the averaged density bias in $z$ has coefficient $4p(-1)^{L/2}m_1/L!$. In particular, the untwisted ring can attain this bias order. To eliminate that coefficient the measure must have $m_1=0$.
 
 With $m_1=0$, the density bias coefficient at order $2L$ is
 
@@ -31,7 +31,7 @@ With $m_1=0$, the density bias coefficient at order $2L$ is
 p\,m_2\left(\frac{4}{(2L)!}+\frac{2}{(L!)^2}\right).
 ```
 
-Reproducing density through degree $2L$ therefore forces $m_2=0$. With both moments zero, $\int\cos^2\phi\,d\mu=1/2$. The ring doublon expectation has a contribution $12p\,a_0^2a_1^2$ at degree $2L$ from the first-winding amplitudes. On the line the two distinct image sites contribute $4p^2 a_0^2a_1^2$ at that degree. Terms involving the zero image alone match. The resulting bias is
+Reproducing density through degree $2L$ therefore forces $m_2=0$. With both moments zero, $\int\cos^2\phi d\mu=1/2$. The ring doublon expectation has a contribution $12p a_0^2a_1^2$ at degree $2L$ from the first-winding amplitudes. On the line the two distinct image sites contribute $4p^2 a_0^2a_1^2$ at that degree. Terms involving the zero image alone match. The resulting bias is
 
 ```math
 \bigl[z^{2L}\bigr]\left(\int F_{L,\mathrm{double}}\,d\mu
