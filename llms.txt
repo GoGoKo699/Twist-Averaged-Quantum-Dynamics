@@ -7,8 +7,12 @@
 - One-setting and static common-flux obstructions: [science/optimality.md](science/optimality.md)
 - Quantitative error and calibration bounds: [science/bounds.md](science/bounds.md)
 - Extension to charge-neutral bond terms and examples: [science/scope.md](science/scope.md)
+- Minimum phase/order settings for three-round occupation simulation on homogeneous odd hopping rings: [science/odd-ring-settings.md](science/odd-ring-settings.md)
+- Companion native-round and repetition comparison: [Odd-Cycle-Trotter-Processing](https://github.com/GoGoKo699/Odd-Cycle-Trotter-Processing)
 - Context and bibliographic references: [references/RELATED_WORK.md](references/RELATED_WORK.md)
 - Learn the project: [learning/FINITE_SIZE_DYNAMICS_BRIDGE.md](learning/FINITE_SIZE_DYNAMICS_BRIDGE.md), then [learning/MILESTONES.md](learning/MILESTONES.md)
 - Reproduce exact arithmetic: [verification/README.md](verification/README.md)
 
 The order-$2L$ claim is a bias guarantee for a finite ring versus the infinite line. The interacting theorem uses a local product preparation and onsite charge-conserving terms plus nearest-neighbor unit-charge transfers. The stronger factorial tail uses quadratic fermion dynamics. The optimality statement uses one normalized time-independent common-flux measure for both density and double occupancy. Statistical error is ordinary bounded-sample error in addition to finite-size bias.
+
+The digital result concerns homogeneous odd rings with hopping-only pulses and diagonal site occupations. Its weak step bias is $O(h^2)$ at fixed duration relative to exact ring dynamics with the same seam mixture. Its separate ring-to-line statement matches the pulse series below $2L$ hopping insertions.
